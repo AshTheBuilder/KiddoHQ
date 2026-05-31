@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Summer HQ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Summer HQ</p>
+          <h1>Summer HQ</h1>
+        </div>
+        <div class="topbar-actions">
+          <button class="ghost-button" id="momButton" type="button">Mama</button>
+          <button class="ghost-button" id="homeButton" type="button">Home</button>
+        </div>
+      </header>
+
+      <main id="app" aria-live="polite"></main>
+    </div>
+
+    <template id="homeTemplate">
+      <section class="world-picker">
+        <button class="world-card olivia-card world-card-button" data-kid-select="olivia" type="button">
+          <p class="world-label">Livy's Summer Edit</p>
+          <h2>Livy</h2>
+          <p>Creative, calm, curated.</p>
+          <span class="card-cta">Open edit</span>
+        </button>
+
+        <button class="world-card jack-card world-card-button" data-kid-select="jack" type="button">
+          <p class="world-label">Jack's Quest Base</p>
+          <h2>Jack</h2>
+          <p>Questy, playful, unlocked.</p>
+          <span class="card-cta">Open base</span>
+        </button>
+      </section>
+    </template>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
